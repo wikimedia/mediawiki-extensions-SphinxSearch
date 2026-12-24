@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"sphinxsearch-desc": "MediaWiki تلاش انجن کوں [http://www.sphinxsearch.com/ Sphinx] نال بدل ݙیندا ہے",
+	"sphinxPowered": "$1 نال چلدا ہے",
+	"sphinxClientFailed": "Sphinx کلائنٹ شروع کائنی کر سڳیا۔",
+	"sphinxSearchFailed": "سوال ناکام: $1",
+	"sphinxPspellError": "pspell ایکسٹینشن شروع کائنی کر سڳیا۔"
+}
